@@ -55,6 +55,11 @@ The forecasting experiments are exploratory. Models used different training peri
 - Organize and document Python and SQL code.
 - Prepare a final business recommendations report.
 
+## Project Files
+
+- [Python Analysis Notebook](01_fx_tourism_correlation.ipynb)
+- [SQL Analysis Queries](tourism_analysis.sql)
+
 
 ## Power BI Dashboard
 
