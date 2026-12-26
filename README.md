@@ -54,3 +54,15 @@ The forecasting experiments are exploratory. Models used different training peri
 - Publish the Power BI dashboard screenshots.
 - Organize and document Python and SQL code.
 - Prepare a final business recommendations report.
+
+
+## Power BI Dashboard
+
+### Page 1 — Tourism Overview
+![Tourism Overview](01_tourism_overview.png)
+
+### Page 2 — Economic Analysis
+![Economic Analysis](02_economic_analysis.png)
+
+### Page 3 — Forecasting Results
+![Forecasting Results](03_forecasting_results.png)
