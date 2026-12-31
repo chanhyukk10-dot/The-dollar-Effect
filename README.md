@@ -89,7 +89,7 @@ The analysis was developed in Google Colab.
 4. Review the correlation analysis and forecasting model comparisons.
 5. Export `the_dollar_effect_dashboard.csv` for use in Power BI.
 
-**Reproducibility Note:** The notebook requires prepared input CSV files, which are not yet included in this repository. The original data sources are provided above, but some data preparation steps are not fully documented.
+**Reproducibility Note:** The required CSV files are available in the `data/` folder. To reproduce the analysis, download the files and upload them when prompted in the Google Colab notebook. The original data sources are provided above, but some data preparation steps are not fully documented.
 
 ## Analytical Limitations
 
